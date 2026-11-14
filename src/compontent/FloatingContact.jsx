@@ -14,12 +14,10 @@ export default function FloatingContact() {
       {/* Phone Call Button */}
       <div className="relative flex items-center justify-center group">
         {/* Radar ping ripple outer ring */}
-        <span className="absolute -inset-1.5 rounded-full bg-[#004080] opacity-60 animate-ping pointer-events-none" />
-        <span className="absolute -inset-3 rounded-full bg-[#004080]/20 animate-pulse pointer-events-none" />
-
+        
         <a
           href="tel:+97450722177"
-          className="relative w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-tr from-[#002952] to-[#004080] text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-transform duration-200 animate-call-beacon group-hover:animate-none cursor-pointer"
+          className="relative w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-tr from-[#002952] to-[#004080] text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-transform duration-200 group-hover:animate-none cursor-pointer"
           aria-label="Call Us Directly"
         >
           <Phone className="w-5 h-5 sm:w-6 sm:h-6" />
@@ -38,14 +36,12 @@ export default function FloatingContact() {
       {/* WhatsApp Button */}
       <div className="relative flex items-center justify-center group">
         {/* Radar ping ripple outer ring */}
-        <span className="absolute -inset-1.5 rounded-full bg-[#25D366] opacity-60 animate-ping pointer-events-none" />
-        <span className="absolute -inset-3 rounded-full bg-[#25D366]/20 animate-pulse pointer-events-none" />
 
         <a
           href="https://wa.me/97450722177"
           target="_blank"
           rel="noopener noreferrer"
-          className="relative w-12 h-12 sm:w-14 sm:h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-transform duration-200 animate-wa-beacon group-hover:animate-none cursor-pointer"
+          className="relative w-12 h-12 sm:w-14 sm:h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-transform duration-200 group-hover:animate-none cursor-pointer"
           aria-label="Chat on WhatsApp"
         >
           <svg className="w-6 h-6 sm:w-7 sm:h-7 fill-current" viewBox="0 0 24 24">
@@ -62,12 +58,11 @@ export default function FloatingContact() {
           </span>
         </a>
       </div>
+
       {/* Instagram Button */}
       <div className="relative flex items-center justify-center group">
         {/* Radar ping ripple outer ring */}
-        <span className="absolute -inset-1.5 rounded-full bg-[#E1306C] opacity-50 animate-ping pointer-events-none" />
-        <span className="absolute -inset-3 rounded-full bg-[#E1306C]/20 animate-pulse pointer-events-none" />
-
+        
         <a
           href="https://www.instagram.com/mbacontractingqa"
           target="_blank"

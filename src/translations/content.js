@@ -13,7 +13,7 @@ export const translations = {
       contact: 'Contact',
       getQuote: 'Get a Quote',
       callUsNow: 'Call us now',
-      chatWhatsApp: 'Or chat with us on WhatsApp',
+      chatWhatsApp: 'Chat with us on WhatsApp',
       chatWA: 'Chat with us on WA',
       requestConsultation: 'Request Consultation',
       exploreServices: 'Explore Our Services',
@@ -86,6 +86,9 @@ export const translations = {
     },
     about: {
       heroHeading: 'Your Trusted Construction Partner',
+      exploreServices: 'Explore Our Services',
+      chatWhatsApp: 'Chat with us on WhatsApp',
+      chatWA: 'Chat with us on WhatsApp',
       heroParagraph:
         "Since our founding, MBA Contracting has been dedicated to delivering professional building construction, finishing, maintenance, and renovation services that Doha homeowners and businesses can rely on. With skilled engineers, transparent pricing, and a commitment to excellence, we've become a trusted partner for properties across Qatar.",
       missionTitle: 'Our Mission',
@@ -295,7 +298,7 @@ export const translations = {
       contact: 'تواصل معنا',
       getQuote: 'طلب عرض سعر',
       callUsNow: 'اتصل بنا الآن',
-      chatWhatsApp: 'أو تواصل معنا عبر واتساب',
+      chatWhatsApp: 'تواصل معنا عبر واتساب',
       chatWA: 'تواصل معنا عبر واتساب',
       requestConsultation: 'اطلب استشارة',
       exploreServices: 'اكتشف خدماتنا',
@@ -368,6 +371,9 @@ export const translations = {
     },
     about: {
       heroHeading: 'شريكك الموثوق في البناء والمقاولات',
+      exploreServices: 'اكتشف خدماتنا',
+      chatWhatsApp: 'تواصل معنا عبر واتساب',
+      chatWA: 'تواصل معنا عبر واتساب',
       heroParagraph:
         'منذ تأسيسها، حرصت إم بي إيه للمقاولات على تقديم خدمات احترافية في بناء المباني والتشطيب والصيانة والتجديد، يعتمد عليها أصحاب المنازل والشركات في الدوحة. وبفضل مهندسين مهرة وأسعار مناسبة وجودة عالية والاتزام بالتميّز، أصبحنا شريكاً موثوقاً للعقارات في مختلف أنحاء قطر.',
       missionTitle: 'رسالتنا',
